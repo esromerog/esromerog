@@ -310,6 +310,23 @@ img {
   height: auto;
 }
 
+/* Side-by-side media in MDX: <Row> ... </Row> */
+.media-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin: 1.5rem 0;
+
+  > * {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+  }
+}
+
 .bg-black {
   background-color: black;
 }

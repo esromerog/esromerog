@@ -4,6 +4,9 @@ import { Publication } from './_components/Publication'
 
 const components = {
   Publication,
+  Row: ({children}) => (
+    <div className='media-row'>{children}</div>
+  ),
   h1: ({children}) => (
     <h1>{children}</h1>
   ),
