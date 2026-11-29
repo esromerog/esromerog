@@ -1,0 +1,28 @@
+src/mdx-components.tsx
+  s_17eabf94e4dd44::t_3217ff9d5c2c3a 7-9
+src/content/get-it-together.mdx
+  h_19bb0876386cb1 10,33-60
+src/app/global.scss
+  s_17eabf94e4dd44::t_3217ff9d5c2c3a 313-329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6baf605e3df6cb35dc4635886d24c77a05bcc9a5",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_17eabf94e4dd44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e3f87753-5aa4-478d-8512-1b19695b9735",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
