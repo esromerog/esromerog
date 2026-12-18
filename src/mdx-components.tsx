@@ -1,9 +1,11 @@
 import type { MDXComponents } from 'mdx/types'
 import Image, {ImageProps} from 'next/image'
 import { Publication } from './_components/Publication'
+import Carousel from './_components/Carousel'
 
 const components = {
   Publication,
+  Carousel,
   Row: ({children}) => (
     <div className='media-row'>{children}</div>
   ),

@@ -3,17 +3,15 @@ import path from "node:path";
 
 const CONTENT_DIR = path.join(process.cwd(), "src/content");
 
-// Order of the project cards. Any other file in content/ (a new project, a draft) follows
-// automatically, so adding the file is all it takes.
 const ordered = [
   "quantified-self",
-  "stop-to-play",
   "beat-motion",
   "mutual-wave-machine",
+  "get-it-together",
   "mynd-music",
   "thousand-word-speller",
   "waterfall",
-  "get-it-together",
+  "stop-to-play",
   "sweet-and-sour",
   "midnight-gala",
   "xenbox",

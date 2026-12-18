@@ -6,11 +6,12 @@ export const metadata = defineMetadata({
     { name: "Game", show: true },
     { name: "Playful Intervention", show: true },
   ],
-  draft: true,
   description:
-    "An online multiplayer game to bring small moments of joy during commutes.",
+    "A multiplayer game to bring small moments of joy to subway commutes.",
   role: "Co-developer · Playtester",
+  thumbnail: "/images/projects/stop-to-play/hopscotch-setup.jpg",
   start: "2025-09",
+  end: "2025-12",
   links: [
     {
       url: "https://github.com/esromerog/mim",
@@ -22,3 +23,46 @@ export const metadata = defineMetadata({
     },
   ],
 });
+
+
+We attempted to bring small moments of what we called "social non-social" play into the NYC subway by creating a simple multiplayer experience that people could access by scanning a QR-code.
+
+The original team's mission was to create small moments of connection in everyday spaces so commuters can break routines, build a larger sense of community, and foster mindfulness and happiness. 
+
+This was developed in collaboration with [Matthew Lam](https://lammbot.itch.io), [Finlay Logan](https://finlay-logan.itch.io), and [Mars So](https://whereismars.itch.io) during our MFA at NYU Tisch for the Game Design I course.
+
+## Development & Process
+This project's initial version was a series of one-week prototypes at a subway station. During this time, we tried
+* Adding a basketball hoop to trashcans
+* Emoji stickers
+* Hopscotch in the mezzanine level
+* A Spotify Jam
+* Rock-paper-scissors across platforms
+* A clicker incremental game that made uptown and downtown platforms face each other.
+
+<Carousel maxWidth="24rem">
+  <img src="/images/projects/stop-to-play/stickers-wall.jpg" alt="Emoji stickers on the wall beside an escalator" />
+  <img src="/images/projects/stop-to-play/rps-posters.jpg" alt="Rock, paper, scissors signs on a platform column" />
+  <img src="/images/projects/stop-to-play/hopscotch-setup.jpg" alt="Taping a hopscotch grid onto the station floor" />
+  <img src="/images/projects/stop-to-play/spotify-jam-cards.jpg" alt="Spotify Jam QR codes" />
+  <img src="/images/projects/stop-to-play/clicker-poster.jpg" alt="Hand-drawn Beat the Other Platform poster with a QR code" />
+</Carousel>
+
+We got the most of our success through the clicker game, with more than 2000 clicks, so we decided to pursue it further and polish it. 
+During this process, we leaned into the direction of "collaborative real-time anonymous music-making". Basically, we made the clicking game more interactive by creating virtual rooms with personalized kamojis, visual representations of the clicking, and melodic sounds.
+
+<Row>
+<img src="/images/projects/stop-to-play/chorus-gameplay.gif" alt="Gameplay of the final version" style={{ maxWidth: "min(24rem, 100%)", margin: "0 auto" }} />
+</Row>
+
+## Future development
+Alongside Matthew Lam, some of these ideas were carried on to a later game: [Dead-Drop Delivery](https://dead-drop-delivery.vercel.app). 
+This was a large-scale social strategy game where people could defend and conquer a digital map of the subway.
+It was developed as a quick one-week-prototype for a potential MFA thesis project.
+
+
+<Row>
+  <img src="/images/projects/stop-to-play/dead-drop-map.jpg" alt="Dead-Drop Delivery game map with unclaimed and held subway stations" />
+  <img src="/images/projects/stop-to-play/dead-drop-claim.jpg" alt="Station card for unclaimed Borough Hall with the option to capture it" />
+  <img src="/images/projects/stop-to-play/dead-drop-attack.jpg" alt="Station card for Atlantic Avenue, held by the Triangle team, with the option to attack it" />
+</Row>
