@@ -26,8 +26,8 @@ export default async function CV() {
       <FilteredSections
         categories={profile.categories}
         sections={[
-          { title: "Experience", entries: withoutMore(experience), starrable: true },
-          { title: "Projects", entries: withoutMore(projects), starrable: true },
+          { title: "Experience", entries: withoutMore(experience) },
+          { title: "Projects", entries: withoutMore(projects) },
           { title: "Publications, Conferences, and Awards", entries: honors },
         ]}
         skills={skills}

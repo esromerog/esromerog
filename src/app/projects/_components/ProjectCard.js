@@ -1,10 +1,5 @@
 import Link from "next/link";
 
-// Set by the projects page from the CV: `highlight: true` in content/cv/master.yml.
-export function isHighlight(metadata) {
-  return metadata.highlight === true;
-}
-
 export default function ProjectCard({ slug, metadata }) {
   const { name, tags, description, thumbnail, href, start } = metadata;
   const year = start?.slice(0, 4);
@@ -23,7 +18,6 @@ export default function ProjectCard({ slug, metadata }) {
         </h2>
         {year && (
           <p className="card-box card-year">
-            {isHighlight(metadata) && <span className="card-star">✦</span>}
             {year}
           </p>
         )}

@@ -754,7 +754,6 @@ img {
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
   padding: 8px 16px; // same box as .button-primary
   border: 1px solid var(--color-border);
   background: transparent;
@@ -766,20 +765,6 @@ img {
 
   &.active {
     background: var(--color-mint);
-  }
-
-  &.chip-star {
-    padding-left: 12px;
-  }
-
-  .chip-star-icon {
-    font-size: 16px;
-    line-height: 1;
-  }
-
-  .chip-x {
-    font-size: 16px;
-    margin-right: -4px;
   }
 }
 
@@ -838,16 +823,6 @@ img {
       text-decoration: underline;
       text-underline-offset: 3px;
     }
-  }
-
-  .card-year {
-    gap: 8px;
-  }
-
-  .card-star {
-    color: var(--color-accent-strong);
-    font-size: 16px;
-    line-height: 1;
   }
 
   // Square: same height as the other header tags (24px line + 2 * 8px padding + 2px border).

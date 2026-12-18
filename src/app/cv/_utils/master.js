@@ -7,7 +7,7 @@ import YAML from "yaml";
 const FILE = "content/cv/master.yml";
 const MASTER_PATH = path.join(process.cwd(), "src", FILE);
 
-const ENTRY_KEYS = ["id", "name", "role", "org", "orgUrl", "start", "end", "highlight", "categories", "links", "bullets", "more"];
+const ENTRY_KEYS = ["id", "name", "role", "org", "orgUrl", "start", "end", "categories", "links", "bullets", "more"];
 
 function fail(message) {
   throw new Error(`${FILE}: ${message}`);
@@ -57,8 +57,13 @@ export function readMaster() {
   };
 }
 
-// Ids of the entries marked `highlight: true` (the projects page stars these too).
-export function highlightedIds() {
+// Filter categories of each experience/project entry, by id (used by the projects page).
+export function categoriesById() {
   const { experience, projects } = readMaster();
-  return new Set([...experience, ...projects].filter((e) => e.highlight).map((e) => e.id));
+  return new Map(
+    [...experience, ...projects].map((e) => [
+      e.id,
+      [...new Set([...(e.categories ?? []), ...e.bullets.flatMap((b) => b.categories ?? [])])],
+    ]),
+  );
 }

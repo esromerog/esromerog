@@ -1,15 +1,14 @@
-import clsx from "clsx";
 import { formatRange } from "../_utils/dates";
 import { visibleBullets } from "../_utils/categories";
 
 // Experience (and honors, education) read "Role: Name" over "@ Org".
 // Projects lead with their name, with "Role @ Org" underneath.
-export default function CvEntry({ id, kind, role, name, org, bullets, links, orgUrl, start, end, category, starred }) {
+export default function CvEntry({ id, kind, role, name, org, bullets, links, orgUrl, start, end, category }) {
   const project = kind === "project";
   const title = project ? name : name ? `${role}: ${name}` : role;
   const lead = project ? role : null;
   return (
-    <article id={id} className={clsx("cv-entry", starred && "cv-starred")}>
+    <article id={id} className="cv-entry">
       <div className="cv-entry-head">
         <h3>{title}</h3>
         <span className="cv-dates">{formatRange(start, end)}</span>

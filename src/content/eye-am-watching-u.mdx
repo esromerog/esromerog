@@ -6,12 +6,12 @@ export const metadata = defineMetadata({
   description:
     "An alt-control game where you use a real umbrella to move, fight, and defend yourself against a boss",
   role: "Hardware Engineer & Tech Artist",
-  filters: ["games-art"],
-  start: "2024-09",
-  end: "2024-12"
+  start: "2026-09",
+  end: "2026-12",
+  thumbnail: "/images/projects/eye-am-watching-u/gameplay-defending.jpg",
   links: [
     {
-        url: "https://drive.google.com/file/d/18i2g1WE8y4VPoYPqVSVr-gxVNLJ0HLB4/view?usp=share_link".
+        url: "https://drive.google.com/file/d/18i2g1WE8y4VPoYPqVSVr-gxVNLJ0HLB4/view?usp=share_link",
         label: "Video"
     }
   ]
@@ -19,6 +19,13 @@ export const metadata = defineMetadata({
 
 
 _eye am watching U_ is an alt-control game where you fight an ultimate and dramatic battle against a powerful boss using only your trusty umbrella to defend yourself, fly around the arena, and shoot back.
+
+{/* REVIEW: image alt text is AI-drafted. */}
+<Row>
+  <img src="/images/projects/eye-am-watching-u/gameplay-defending.jpg" alt="The player blocking the boss's laser attacks with an umbrella shield" />
+  <img src="/images/projects/eye-am-watching-u/gameplay-flying.jpg" alt="The player gliding above the arena with the umbrella open" />
+  <img src="/images/projects/eye-am-watching-u/gameplay-shooting.jpg" alt="First-person view of the player shooting an eye with the closed umbrella" />
+</Row>
 
 The player has to constantly change and adapt how they use an umbrella to successfully respond to attacks. The controller uses our intuition for this object’s natural behavior to create a powerful weapon, shield, and glider.
 
@@ -33,6 +40,11 @@ I was in charge of hardware integration and development. The technology stack wa
 * XIAO ESP32 as the main microcontroller communicating wirelessly to an Arduino Uno
 * A custom device built on Unity's new input system and the [Ardity library](https://assetstore.unity.com/packages/tools/integration/ardity-arduino-unity-communication-made-easy-123819?srsltid=AY6E960X05Ne0cU8YtBjgnbcjGKTG9cekI1O8DcDMiavQeHqoU1nGDW-). 
 
+{/* REVIEW: image alt text is AI-drafted. */}
+<Row>
+  <img src="/images/projects/eye-am-watching-u/umbrella-blender.png" alt="Blender model of the electronics housings mounted on the umbrella handle" />
+  <img src="/images/projects/eye-am-watching-u/component-diagram.png" alt="Hand-drawn dimensions of the battery, microcontroller, keyboard switch, and reed switch" />
+</Row>
 
 ## AI-Usage Disclosure
 In this project, we used Claude and ChatGPT to assist in gameplay coding, shader programming, and for debugging of the Arduino tech stack.

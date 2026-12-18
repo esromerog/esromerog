@@ -4,6 +4,7 @@ import PrintButton from "../_components/PrintButton";
 import { getVariant, listVariantSlugs } from "../_utils/getVariant";
 
 // Variants are tailored CVs: content/cv/variants/<slug>.md becomes /cv/<slug>.
+// Local only: the .dev.js name leaves this page out of production builds (see next.config.ts).
 export const dynamicParams = false;
 
 export function generateStaticParams() {

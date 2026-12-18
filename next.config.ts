@@ -6,7 +6,11 @@ import path from 'path'
 const nextConfig: NextConfig = {
   output: "export",
   distDir: "build",
-  pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
+  // *.dev.js pages exist only under `next dev`, so they are never exported or deployed.
+  pageExtensions: [
+    "js", "jsx", "md", "mdx", "ts", "tsx",
+    ...(process.env.NODE_ENV === "development" ? ["dev.js"] : []),
+  ],
   webpack: (config) => {
     config.module.rules.push({
       test: /\.(glsl|vs|fs|vert|frag)$/,

@@ -1,6 +1,6 @@
 # Your whole CV, in the order /cv shows it. Every fact lives here once; tailored CVs
 # (content/cv/variants/*.md) pick from it.
-# Your name, contact links and the /cv filter chips are in content/cv/profile.json.
+# Your name, contact links and the filter chips (/cv and projects) are in content/cv/profile.json.
 #
 # An entry:
 #   - id: get-it-together          Required. If src/content/<id>.mdx exists, the entry is that
@@ -10,13 +10,12 @@
 #     org: New York University
 #     start: "2026-03"             "YYYY" or "YYYY-MM"; end can be "present". Only for entries
 #     end: "2026-05"               without a page (a page's dates win otherwise, unless you set them here).
-#     highlight: true              Starred, shown by the Highlights chip, and starred on the projects page.
-#     categories: [Games]          Which chips on /cv show this entry.
+#     categories: [Games & Art]    Which filter chips show this entry, on /cv and the projects page.
 #     links: [Itch Page]           Labels of the page's links, "Project page", or { label: …, url: … }.
 #     bullets:                     Shown on /cv, in this order.
 #       - Co-designed a local multiplayer party-combat game…
 #       - text: A bullet that only shows under some chips
-#         categories: [Games]
+#         categories: [Games & Art]
 #     more:                        Extra or alternate wording. Only tailored CVs show these.
 #       - …
 #
@@ -27,11 +26,11 @@ experience:
     name: MindHive & YouQuantified
     role: Developer & Educational Researcher
     org: New York University
-    highlight: true
+    categories: [Science & Education]
     bullets:
       - Led the design of a web-based app, YouQuantified, to teach students how to visualize real-time biosensor & face tracking data.
       - text: Co-designed data collection, analysis, and visualization tools with and without LLM agents in the MindHive platform.
-        categories: [Engineering, Education]
+        categories: [Science & Education]
       - Co-implemented the platform in high school and middle school classrooms in Boston and NYC, and ran workshops with NYSCI's Explainers on biosensing and real-time face and emotion recognition, with Columbia's ARNI lab.
       - Co-created a design system and the UX / UI for data visualization tools for MindHive, a platform used by 500+ students to plan and run cognitive science studies.
 
@@ -41,16 +40,14 @@ experience:
     org: New York University Tisch School of the Arts
     start: "2026-09"
     end: "2026-12"
-    highlight: true
-    categories: [Games, Education]
+    categories: [Games & Art, Science & Education]
     bullets:
       - Helped first-year game-design graduate students with code, game design, and visual art questions. Assisted professors in classroom management and facilitated peer feedback and playtesting.
 
   - id: xenbox
     role: Data Visualization & Analysis
     org: New York University MindHive Lab
-    highlight: true
-    categories: [Engineering]
+    categories: [Science & Education]
     links: [RollingStone Article]
     bullets:
       - Worked in collaboration with researchers and musicians from The Grateful Dead and Phish to develop a data analysis pipeline for a dyadic jamming session where heart-rate, skin conductance, and brain data were being collected in real-time.
@@ -60,7 +57,7 @@ experience:
     role: Assistant
     org: New York University
     start: "2025-10"
-    categories: [Games, Interactive Art & Technology]
+    categories: [Games & Art]
     bullets:
       - Assisted in running the initial playtest for a large-scale social game and artistic experience designed by Eric Zimmerman.
 
@@ -68,7 +65,7 @@ experience:
     role: Member of Showcase Committee
     org: New York University
     start: "2026-03"
-    categories: [Games]
+    categories: [Games & Art]
     bullets:
       - Helped in the organization of our annual Game Center Spring Showcase with more than 800 attendees. Specifically, I was part of the team involved in branding & printed materials.
 
@@ -77,7 +74,7 @@ experience:
     role: Collaborator
     org: New York University, NYSCI
     start: "2025-03"
-    categories: [Education]
+    categories: [Science & Education]
     bullets:
       - Ran a series of educational workshops and helped in the co-design of tabletop activities and games with their "Explainers". We explored technologies for biosensing and real-time machine learning models for facial and emotion recognition from video streams.
       - Collaborated with Columbia's ARNI lab for the brainstorming and design of these activities.
@@ -88,7 +85,7 @@ experience:
     org: Tecnológico de Monterrey, Monterrey
     start: "2022-08"
     end: "2023-06"
-    categories: [Engineering, Education]
+    categories: [Science & Education]
     bullets:
       - Co-developed software for the real-time data collection, recording, and preprocessing of a brain-to-brain synchrony study in education.
       - Co-wrote and published a review on the use of Wearable Devices in Education.
@@ -99,7 +96,7 @@ experience:
     org: Tecnológico de Monterrey, Guadalajara
     start: "2022-03"
     end: "2023-06"
-    categories: [Engineering]
+    categories: [Science & Education]
     bullets:
       - Conducted research on motor rehabilitation treatments using a neuroprosthesis.
 
@@ -109,7 +106,7 @@ experience:
     org: Tecnológico de Monterrey, Guadalajara
     start: "2022-01"
     end: "2023-06"
-    categories: [Education, Interactive Art & Technology]
+    categories: [Games & Art, Science & Education]
     bullets:
       - Led a 30+ member student club dedicated to neuroscience workshops, science outreach, and research.
       - Worked on biofeedback-based games and installations for events and hackathons for the student community.
@@ -121,16 +118,14 @@ projects:
     org: New York University MindHive / YouQuantified Lab
     start: "2026-06"
     end: present
-    highlight: true
-    categories: [Games, Interactive Art & Technology]
+    categories: [Games & Art]
     bullets:
       - Co-designed large-scale game events with customizable avatars, leaderboards, and mechanics based on brainwave data using the YouQuantified platform and p5.js. Co-hosted experiences for 100+ players at Pioneer Works and Nowadays in NYC.
 
   - id: get-it-together
     role: Digital Game Design
     org: New York University
-    highlight: true
-    categories: [Games]
+    categories: [Games & Art]
     links: [Itch Page]
     bullets:
       - Co-designed a local multiplayer party-combat game developed by a team of four game designers.
@@ -141,16 +136,14 @@ projects:
     name: Stop To Play
     role: Playful Intervention
     org: New York University
-    highlight: true
-    categories: [Games, Interactive Art & Technology]
+    categories: [Games & Art]
     bullets:
       - Co-developed and playtested a "playful intervention" designed for the NYC Subway. This was an online multiplayer incremental game for "social non-social play" or simple anonymous interactions between strangers in their commutes.
 
   - id: mutual-wave-machine
     role: Local Production
     org: Tecnológico de Monterrey, Guadalajara
-    highlight: true
-    categories: [Interactive Art & Technology, Engineering]
+    categories: [Games & Art, Science & Education]
     bullets:
       - Led the 3D design, fabrication, and data processing and visualization pipeline of a version of the Mutual Wave Machine, originally by professor Suzanne Dikker.
       - This was a 2-person art installation where people could sit in front of each other and visualize their "shared synchrony" as measured by EEG headsets.
@@ -159,8 +152,7 @@ projects:
   - id: mynd-music
     role: Creative Lead & Game Designer
     org: Tecnológico de Monterrey & Laboratorio de Arte AC
-    highlight: true
-    categories: [Interactive Art & Technology, Engineering]
+    categories: [Games & Art, Science & Education]
     bullets:
       - Designed and developed a Unity-based VR experience with real-time auditory feedback derived from correlating users' affective states. This project was presented and demoed at the incMTY 2022 festival.
       - Led the data processing pipeline, visual design, and coordinated the 3D artist and music composer.
@@ -171,7 +163,7 @@ projects:
     org: Tecnológico de Monterrey, BS
     start: "2024-01"
     end: "2024-06"
-    categories: [Engineering]
+    categories: [Science & Education]
     bullets:
       - Co-developed a route-planning algorithm for deep brain-tumor dissection surgery using ML-based segmentation of MRI and CT images.
       - Presented as the capstone project for my biomedical engineering bachelor's degree.
@@ -182,7 +174,7 @@ projects:
     org: New York University Game Center
     start: "2026-09"
     end: present
-    categories: [Games]
+    categories: [Games & Art]
     bullets:
       - Co-designed a game for strangers and friends to find "common ground" that changes the way people naturally interact in dating apps.
       - It builds on our earlier thesis concept, bommo, which was a large-scale game that adds small moments of social play and collection to the traditional experience of buying a drink.
@@ -190,7 +182,7 @@ projects:
   - id: prototype-studio-mixtape
     role: Digital Game Design
     org: New York University
-    categories: [Games]
+    categories: [Games & Art]
     links: [Itch Page]
     bullets:
       - A collection of 14 one-week games made for my MFA Prototype Studio course. Showed six of those games at NYU's Game Center winter showcase.
@@ -199,7 +191,7 @@ projects:
   - id: beat-motion
     role: Developer
     org: Guadalajara, México
-    categories: [Interactive Art & Technology, Engineering]
+    categories: [Games & Art, Science & Education]
     bullets:
       - Led the design of a Kinect-based MIDI controller used to translate limb positions into knobs and triggers for music production and performance.
       - The project was showcased at a creative technology fair at Universidad Jesuita de Guadalajara (ITESO).
@@ -209,7 +201,7 @@ projects:
     role: Hardware & Software Engineer
     org: New York University
     start: "2026-09"
-    categories: [Games, Engineering, Interactive Art & Technology]
+    categories: [Games & Art, Science & Education]
     bullets:
       - Alt control game where you fight a boss using a physical umbrella to defend, move, and shoot back.
       - Wireless controller with a microcontroller, rechargeable battery, accelerometer + gyro, sensors for opening & closing, and switches for shooting.
@@ -217,14 +209,14 @@ projects:
   - id: midnight-gala
     role: Analogue Game Design
     org: New York University
-    categories: [Games]
+    categories: [Games & Art]
     bullets:
       - Polished, playtested, and co-designed a large-scale (12+ people) social deduction party game for events & gatherings.
 
   - id: sweet-and-sour
     role: Analogue Game Design
     org: New York University
-    categories: [Games]
+    categories: [Games & Art]
     bullets:
       - Co-designed a four to six player role-playing game about family dynamics.
 
@@ -232,14 +224,14 @@ projects:
   - id: thousand-word-speller
     role: Developer
     org: BR41N.IO Hackathon
-    categories: [Interactive Art & Technology, Engineering]
+    categories: [Games & Art, Science & Education]
     # REVIEW: AI-drafted in the Hinge CV; no earlier wording to compare with.
     bullets:
       - Programmed a brain-computer interface speller to communicate mental imagery without speech or movement by using P-300 & diffusion-based image generation. Obtained 2nd place in the Programming & Arts category at the hackathon.
 
   - id: waterfall
     role: VR Platformer
-    categories: [Interactive Art & Technology, Engineering, Games]
+    categories: [Games & Art, Science & Education]
     links: [Project page]
     bullets:
       - VR first-person platformer where a user's concentration, as measured by EEG, controls the flow of time.
@@ -251,7 +243,7 @@ honors:
     name: YouQuantified
     org: "5th International Mobile Brain / Imaging Conference in Piran, Slovenia"
     start: "2024"
-    categories: [Education, Engineering]
+    categories: [Science & Education]
     orgUrl: https://www.zrs-kp.si/wp-content/uploads/2024/12/Zbornik-povzetkov-MOBI-CONFERENCE_ONLINE1.pdf#page=52
     projects: [quantified-self]
 
@@ -260,7 +252,7 @@ honors:
     name: Pictures From the Mind
     org: Tecnológico de Monterrey, Guadalajara
     start: "2024"
-    categories: [Interactive Art & Technology]
+    categories: [Games & Art]
     orgUrl: https://www.ted.com/tedx/events/51496
 
   - id: gs1-nyu-2024
@@ -271,7 +263,7 @@ honors:
       - label: Link
         url: https://gstudies.one
     start: "2024"
-    categories: [Interactive Art & Technology]
+    categories: [Games & Art]
 
   - id: wearable-biosensors-sensors-2024
     role: Publication
@@ -280,8 +272,8 @@ honors:
     links:
       - label: Link
         url: https://pubmed.ncbi.nlm.nih.gov/38676053/
-    start: "2024-04"
-    categories: [Education, Engineering]
+    start: "2024"
+    categories: [Science & Education]
 
   - id: br41n-hackathon-2023
     role: Award
@@ -291,7 +283,7 @@ honors:
       - label: Link
         url: https://www.br41n.io/Spring-School-2023
     start: "2023-04"
-    categories: [Interactive Art & Technology, Engineering]
+    categories: [Games & Art, Science & Education]
     projects: [thousand-word-speller]
 
 education:
@@ -310,36 +302,36 @@ skills:
   - group: Game Development & Interactive Systems
     items:
       - text: Unity (C#) for complex systems, custom physics & multiplayer
-        categories: [Games, Engineering]
+        categories: [Games & Art, Science & Education]
       - text: Game persistence and networking with alternative input sources (phones and physical devices)
-        categories: [Games, Engineering]
+        categories: [Games & Art, Science & Education]
       - text: Analogue game design for social experiences
-        categories: [Games]
+        categories: [Games & Art]
       - text: Biofeedback-driven games with heart & brain data
-        categories: [Games, Interactive Art & Technology]
+        categories: [Games & Art]
       - text: Tech art & shader coding
-        categories: [Games, Interactive Art & Technology]
+        categories: [Games & Art]
       - text: Mocap & animation
-        categories: [Games, Interactive Art & Technology]
+        categories: [Games & Art]
   - group: Design & Web
     items:
       - text: Full-stack development & deployment
-        categories: [Engineering]
+        categories: [Science & Education]
       - text: Git workflows & collaborative development
-        categories: [Games, Engineering]
+        categories: [Games & Art, Science & Education]
       - text: UX/UI mockups and design systems in Figma
-        categories: [Education, Games]
+        categories: [Games & Art, Science & Education]
       - text: Creative data visualization in p5.js & Processing
-        categories: [Interactive Art & Technology, Education]
+        categories: [Games & Art, Science & Education]
   - group: Physical Computing & Fabrication
     items:
       - text: Electronics design & prototyping with Arduino and other microcontrollers
-        categories: [Engineering, Interactive Art & Technology]
+        categories: [Games & Art, Science & Education]
       - text: "3D modeling & printing in Fusion 360 & AutoCAD"
-        categories: [Engineering]
+        categories: [Science & Education]
   - group: Data Processing & Research
     items:
       - text: Signal processing from multi-modal data & biosignals
-        categories: [Engineering]
+        categories: [Science & Education]
       - text: Real-time ML classification and LLM agent design with LangGraph
-        categories: [Engineering]
+        categories: [Science & Education]

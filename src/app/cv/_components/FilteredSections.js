@@ -6,19 +6,15 @@ import CvEntry from "./CvEntry";
 import PrintButton from "./PrintButton";
 import { matches, visibleSkills } from "../_utils/categories";
 
-const HIGHLIGHTS = "Highlights";
-
 export default function FilteredSections({ categories, sections, skills, children }) {
-  const [filter, setFilter] = useState(null);
-  const highlights = filter === HIGHLIGHTS;
-  const category = highlights ? null : filter;
+  const [category, setCategory] = useState(null);
   const visibleSkillGroups = visibleSkills(skills, category);
 
   // Clears the filter for "Print all"; returns what puts it back.
   const showAll = () => {
-    const previous = filter;
-    setFilter(null);
-    return () => setFilter(previous);
+    const previous = category;
+    setCategory(null);
+    return () => setCategory(previous);
   };
 
   return (
@@ -27,32 +23,24 @@ export default function FilteredSections({ categories, sections, skills, childre
         <PrintButton showAll={showAll} />
       </div>
       <div className="cv-filter no-print">
-        {[null, HIGHLIGHTS, ...categories].map((c) => (
+        {[null, ...categories].map((c) => (
           <button
             key={c ?? "all"}
-            className={clsx("cv-chip", filter === c && "active")}
-            onClick={() => setFilter(c)}
+            className={clsx("cv-chip", category === c && "active")}
+            onClick={() => setCategory(c)}
           >
             {c ?? "All"}
           </button>
         ))}
       </div>
-      {sections.map(({ title, entries, starrable }) => {
-        // Highlights narrows the starrable sections (experience, projects) to `highlight: true`.
-        const visible = entries.filter((e) =>
-          highlights ? !starrable || e.highlight : !category || matches(e, category),
-        );
+      {sections.map(({ title, entries }) => {
+        const visible = entries.filter((e) => !category || matches(e, category));
         if (!visible.length) return null;
         return (
           <section className="cv-section" key={title}>
             <h2>{title}</h2>
             {visible.map((e) => (
-              <CvEntry
-                key={e.id ?? e.role + e.name}
-                {...e}
-                category={category}
-                starred={starrable && e.highlight}
-              />
+              <CvEntry key={e.id ?? e.role + e.name} {...e} category={category} />
             ))}
           </section>
         );

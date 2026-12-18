@@ -1,7 +1,6 @@
 
 .cv {
   --cv-pink: #ff7c94;
-  --cv-marker: "✦";
   --cv-contact: 18px;
 
   --cv-print-heading-color: var(--cv-pink);
@@ -43,17 +42,10 @@
     }
   }
 
-  .cv-starred h3::after {
-    content: var(--cv-marker);
-    color: var(--cv-pink);
-    margin-left: 6px;
-    font-weight: 400;
-  }
-
   .cv-filter {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 4px;
     margin-top: 1rem;
   }
 
@@ -227,10 +219,6 @@
 
     .cv-dates {
       font-size: var(--cv-print-body);
-    }
-
-    .cv-starred h3::after {
-      content: none;
     }
 
     .cv-entry ul,

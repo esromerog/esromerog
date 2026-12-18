@@ -11,6 +11,8 @@ import { visibleSkills } from "./categories";
 const VARIANTS_DIR = path.join(process.cwd(), "src/content/cv/variants");
 
 export function listVariantSlugs() {
+  // The folder is git-ignored, so a fresh clone has none.
+  if (!fs.existsSync(VARIANTS_DIR)) return [];
   return fs
     .readdirSync(VARIANTS_DIR)
     .filter((f) => f.endsWith(".md") && !f.startsWith("_"))
@@ -53,7 +55,7 @@ function resolveItem(slug, item, registry, linkOptions) {
   const base = registry.get(id);
   if (!base) throw new Error(`variants/${slug}.md: unknown entry "${id}" (ids are in content/cv/master.yml)`);
 
-  const { categories, highlight, more, ...entry } = { ...base, ...overrides };
+  const { categories, more, ...entry } = { ...base, ...overrides };
   if (base.bullets) entry.bullets = resolveBullets(slug, id, bullets, base);
   if (links) entry.links = resolveLinks(links, linkOptions[id], `variants/${slug}.md "${id}"`);
   return entry;
