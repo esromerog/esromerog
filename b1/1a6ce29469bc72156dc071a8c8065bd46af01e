@@ -1,0 +1,135 @@
+src/app/cv/_components/PrintButton.js
+  s_42a15741ee8c8f::t_8fa7a516621bfe 3-16,19-21,25-26,28
+  s_42a15741ee8c8f::t_bffac330a15837 17-18
+src/app/projects/_utils/slugList.js
+  s_3a6ea931f34801::t_814a43e0ab4b66 1-5,8-31
+  s_3a6ea931f34801::t_660583581b4955 6-7
+src/content/eye-am-watching-u.mdx
+  h_19bb0876386cb1 1-38
+src/content/cv/master.yml
+  h_19bb0876386cb1 56-57,83,121-122,127,138,238,289
+  s_cc99631e1d1ed6::t_9e238ceef27853 35,41,82,147,187,210,214,344
+  s_cc99631e1d1ed6::t_42931e3987d64d 119-120,123-126,128
+  s_83926abde730f6::t_060a07f9238aef 1-8,11-24
+  s_cc99631e1d1ed6::t_c3adb93fcc0e10 9-10,32,36,43,47,118,130-131,142,150,155-156,160,166-177,181-182,188,191-192,195-202,204-205,215,218-219,225-226,229,233,241-242,245
+  s_3a6ea931f34801::t_277d6b7ac4acae 25-31,33-34,37-40,42,44-46,48-55,58-81,84-117,129,132-137,139-141,143-146,148-149,151-154,157-159,161-165,178-180,183-186,189-190,193-194,203,206-209,211-213,216-217,220-224,227-228,230-232,234-237,239-240,243-244,246-288,290-343,345
+src/app/cv/_components/CvEntry.js
+  s_3a6ea931f34801::t_0df4802749e8e5 18,21-22,24-29
+  s_42a15741ee8c8f::t_bffac330a15837 12
+  s_3a6ea931f34801::t_c7a05e9bb89e59 5-10,14,17,19-20,23
+  s_3a6ea931f34801::t_e97c8fb1616ada 30,32
+src/_components/Publication.js
+  s_3a6ea931f34801::t_660583581b4955 4
+src/content/midnight-gala.mdx
+  h_19bb0876386cb1 7
+src/content/quantified-self.mdx
+  s_3a6ea931f34801::t_aa933a5da74492 11
+src/app/projects/page.js
+  s_3a6ea931f34801::t_660583581b4955 5,11-16
+src/app/cv/[variant]/page.js
+  s_42a15741ee8c8f::t_bffac330a15837 27
+  s_3a6ea931f34801::t_827f5c1ab4646a 4
+  s_3a6ea931f34801::t_b0ce9d2ff9b324 1-3,5-26,28-49
+.vscode/settings.json
+  s_3a6ea931f34801::t_1f7d145ce1bdf5 8-15,17
+  s_3a6ea931f34801::t_4953c531fb02b0 6-7
+src/app/cv/_components/CvShell.js
+  s_3a6ea931f34801::t_66ddf27de15b0a 1
+  s_3a6ea931f34801::t_b0ce9d2ff9b324 2-35
+src/content/cv/profile.json
+  s_3a6ea931f34801::t_9a34577d803b50 18
+src/app/cv/_utils/getVariant.js
+  s_3a6ea931f34801::t_f88a0daa5ca466 27-29,32-35,37-38,40-45,50,54,56
+  s_3a6ea931f34801::t_3913246ae1c0f2 1-4,6-26,30-31,46-48,59-83,85-88
+  s_3a6ea931f34801::t_fd84d26ac27b2d 5,36,39,49,51-53,55,57-58,84
+src/content/get-it-together.mdx
+  s_3a6ea931f34801::t_efc0a3b3924f57 12
+src/content/thousand-word-speller.mdx
+  s_5aadc4a64a7067::t_2b25701f4a5a21 29
+src/app/cv/cv.scss
+  s_3a6ea931f34801::t_827f5c1ab4646a 99-114,203-210,236-237
+src/content/prototype-studio-mixtape.mdx
+  h_19bb0876386cb1 1-22
+src/app/cv/_utils/master.js
+  s_3a6ea931f34801::t_660583581b4955 59-64
+  s_3a6ea931f34801::t_6681611289bdc5 1-41,43-49,51-58
+  s_3a6ea931f34801::t_ebac340e32e75b 42,50
+src/app/cv/page.js
+  s_3a6ea931f34801::t_b0ce9d2ff9b324 2,25-28,31-39
+  s_3a6ea931f34801::t_c19c260ebc3f0c 8-9,22,29-30
+src/app/_utils/honors.js
+  s_3a6ea931f34801::t_660583581b4955 1,3-5,8-9,14
+src/app/cv/_utils/getCv.js
+  s_3a6ea931f34801::t_ecb29b3d397d3a 3,8-13,22,28,33,35,37-40,42,44-47,51-55,57,63-64,73-74
+  s_3a6ea931f34801::t_c7a05e9bb89e59 29-30,36,41,43,48-50,71-72
+  s_3a6ea931f34801::t_e97c8fb1616ada 6,14-21,23-26,34,76
+  s_3a6ea931f34801::t_9a34577d803b50 32
+src/app/projects/_components/ProjectCard.js
+  s_3a6ea931f34801::t_660583581b4955 3,5
+src/content/stop-to-play.mdx
+  h_19bb0876386cb1 1,7,9
+  s_3a6ea931f34801::t_d8fb707f7260d7 5-6,8
+src/types/projects.ts
+  s_3a6ea931f34801::t_660583581b4955 3-4
+  s_3a6ea931f34801::t_9bb10402c6c916 33
+src/app/cv/_components/FilteredSections.js
+  s_42a15741ee8c8f::t_3acfdb66bc36d1 9-10,12-14,17-23,27,30,33-34,42,44,47
+  s_3a6ea931f34801::t_c19c260ebc3f0c 40-41,43,51,54
+package.json
+  s_3a6ea931f34801::t_0eca5bd9033561 18,32-33
+package-lock.json
+  s_3a6ea931f34801::t_83601879f0cb2a 22,37-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b11a6ce29469bc72156dc071a8c8065bd46af01e",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_3a6ea931f34801": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "18d38111-2ecc-4df0-a4d1-00081040e849",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_42a15741ee8c8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4062d3e0-0575-4184-aa9a-b1d0b4c58d3d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_5aadc4a64a7067": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9484ddf4-e3a1-4450-979e-b9a27a583fab",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_83926abde730f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3ee1776e-6e2c-4bbe-bcda-c88dbc1f366b",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_cc99631e1d1ed6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "39ee64c1-6b80-4745-bebc-4e30bfb81842",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
