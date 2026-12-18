@@ -1,9 +1,8 @@
 import Link from "next/link";
 
-export const HIGHLIGHT_PRIORITY = 3; // same bar the CV uses for its ✦ entries
-
+// Set by the projects page from the CV: `highlight: true` in content/cv/master.yml.
 export function isHighlight(metadata) {
-  return (metadata.cv?.priority ?? 0) >= HIGHLIGHT_PRIORITY;
+  return metadata.highlight === true;
 }
 
 export default function ProjectCard({ slug, metadata }) {

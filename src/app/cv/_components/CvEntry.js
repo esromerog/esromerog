@@ -2,28 +2,34 @@ import clsx from "clsx";
 import { formatRange } from "../_utils/dates";
 import { visibleBullets } from "../_utils/categories";
 
-export default function CvEntry({ id, role, name, org, summary, bullets, links, orgUrl, start, end, category, starred, skip, bulletSummary = true }) {
+// Experience (and honors, education) read "Role: Name" over "@ Org".
+// Projects lead with their name, with "Role @ Org" underneath.
+export default function CvEntry({ id, kind, role, name, org, bullets, links, orgUrl, start, end, category, starred }) {
+  const project = kind === "project";
+  const title = project ? name : name ? `${role}: ${name}` : role;
+  const lead = project ? role : null;
   return (
-    <article id={id} className={clsx("cv-entry", starred && "cv-starred", skip && "cv-print-skip")}>
+    <article id={id} className={clsx("cv-entry", starred && "cv-starred")}>
       <div className="cv-entry-head">
-        <h3>{name ? `${role}: ${name}` : role}</h3>
+        <h3>{title}</h3>
         <span className="cv-dates">{formatRange(start, end)}</span>
       </div>
-      <p className="cv-org">
-        @ {orgUrl ? <a href={orgUrl}>{org}</a> : org}
-        {links?.map(({ label, url }) => (
-          <span key={label}>
-            {" ["}
-            {url ? <a href={url}>{label}</a> : label}
-            {"]"}
-          </span>
-        ))}
-      </p>
-      {summary && !bulletSummary && <p className="cv-summary">{summary}</p>}
-      {(bullets || (summary && bulletSummary)) && (
+      {(lead || org || links?.length > 0) && (
+        <p className="cv-org">
+          {lead}
+          {org && <>{lead ? " @ " : "@ "}{orgUrl ? <a href={orgUrl}>{org}</a> : org}</>}
+          {links?.map(({ label, url }) => (
+            <span key={label}>
+              {lead || org ? " [" : "["}
+              {url ? <a href={url}>{label}</a> : label}
+              {"]"}
+            </span>
+          ))}
+        </p>
+      )}
+      {bullets?.length > 0 && (
         <ul>
-          {summary && bulletSummary && <li>{summary}</li>}
-          {visibleBullets(bullets, category)?.map(({ text }) => (
+          {visibleBullets(bullets, category).map(({ text }) => (
             <li key={text}>{text}</li>
           ))}
         </ul>

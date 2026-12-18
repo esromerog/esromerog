@@ -2,12 +2,18 @@
 import { slugList } from "./_utils/slugList";
 import { getAllProjectMetadata } from "./_utils/getAllMDX";
 import ProjectsBrowser from "./_components/ProjectsBrowser";
+import { highlightedIds } from "../cv/_utils/master";
 import FragmentCanvas from "fragment-canvas";
 import ShaderBackground from "./_components/ShaderBackground";
 
 export default async function ProjectsPage(props) {
   // return <Garden />;
-  const projects = await getAllProjectMetadata(slugList);
+  // A project is starred when its CV entry has `highlight: true` (content/cv/master.yml).
+  const highlighted = highlightedIds();
+  const projects = (await getAllProjectMetadata(slugList)).map(({ slug, metadata }) => ({
+    slug,
+    metadata: { ...metadata, highlight: highlighted.has(slug) },
+  }));
 
   return (
     <div className="projects-page">

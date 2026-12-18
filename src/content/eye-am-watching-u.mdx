@@ -1,0 +1,38 @@
+import { defineMetadata } from "../types/projects"
+
+export const metadata = defineMetadata({
+  name: "eye am watching U",
+  tags: [{name: "Game", show: true}, {name: "Alt Control", show: true}, {name: "Motion Tracking", show: false}],
+  description:
+    "An alt-control game where you use a real umbrella to move, fight, and defend yourself against a boss",
+  role: "Hardware Engineer & Tech Artist",
+  filters: ["games-art"],
+  start: "2024-09",
+  end: "2024-12"
+  links: [
+    {
+        url: "https://drive.google.com/file/d/18i2g1WE8y4VPoYPqVSVr-gxVNLJ0HLB4/view?usp=share_link".
+        label: "Video"
+    }
+  ]
+});
+
+
+_eye am watching U_ is an alt-control game where you fight an ultimate and dramatic battle against a powerful boss using only your trusty umbrella to defend yourself, fly around the arena, and shoot back.
+
+The player has to constantly change and adapt how they use an umbrella to successfully respond to attacks. The controller uses our intuition for this object’s natural behavior to create a powerful weapon, shield, and glider.
+
+It was developed as a team with [Jingwen Shi](https://jingwens.itch.io) and [Rena Chen](https://rena-chen.itch.io). This project was developed during my MFA in Game Design at NYU for the Beyond the Joystick course.
+
+## Role and Tools
+I was in charge of hardware integration and development. The technology stack was relatively simple, we used:
+* MPU6050 for accelerometer & gyro to detect tilt and heading of the umbrella using the Madgwick filter
+* Kailh Box Navy keyboard switch as the shooting trigger
+* Reed sensor & magnets to detect opening / closing of the umbrella
+* LiPo battery
+* XIAO ESP32 as the main microcontroller communicating wirelessly to an Arduino Uno
+* A custom device built on Unity's new input system and the [Ardity library](https://assetstore.unity.com/packages/tools/integration/ardity-arduino-unity-communication-made-easy-123819?srsltid=AY6E960X05Ne0cU8YtBjgnbcjGKTG9cekI1O8DcDMiavQeHqoU1nGDW-). 
+
+
+## AI-Usage Disclosure
+In this project, we used Claude and ChatGPT to assist in gameplay coding, shader programming, and for debugging of the Arduino tech stack.

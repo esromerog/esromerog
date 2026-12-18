@@ -3,6 +3,15 @@
         "**/*.rpyc": true,
         "**/*.rpa": true,
         "**/*.rpymc": true,
-        "**/cache/": true
+        "**/cache/": true,
+        "game/cache/": true
+    },
+    "[yaml]": {
+        "editor.wordWrap": "on",
+        "editor.wrappingIndent": "indent"
+    },
+    "[markdown]": {
+        "editor.wordWrap": "on",
+        "editor.wrappingIndent": "indent"
     }
 }

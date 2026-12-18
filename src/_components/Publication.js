@@ -1,7 +1,7 @@
 import { formatRange } from "../app/cv/_utils/dates";
 import { getHonor, honorsForProject } from "../app/_utils/honors";
 
-// One publication / talk / award, rendered from content/cv/honors.json.
+// One publication / talk / award, rendered from the honors in content/cv/master.yml.
 // Usage in MDX: <Publication id="mobi-2024" />
 export function Publication({ id }) {
   const { name, role, org, orgUrl, links, start, end } = getHonor(id);

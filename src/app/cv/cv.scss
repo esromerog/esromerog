@@ -96,6 +96,22 @@
 
   }
 
+  // Free-form markdown from a variant's body (intro paragraph, highlights, ...).
+  .cv-freeform {
+    margin-top: 1rem;
+
+    p {
+      margin: 0 0 0.5rem;
+    }
+
+    ul {
+      margin: 0.25rem 0 0;
+      padding-left: 1.5rem;
+      font-size: 16px;
+      line-height: 1.5rem;
+    }
+  }
+
   .cv-entry-head {
     display: flex;
     justify-content: space-between;
@@ -131,11 +147,6 @@
 
   .navbar-container,
   .no-print {
-    display: none !important;
-  }
-
-  // Default print = highlights only; "Print all" sets data-print-all on <html>.
-  html:not([data-print-all]) .cv-print-skip {
     display: none !important;
   }
 
@@ -189,6 +200,14 @@
       break-after: avoid;
     }
 
+    .cv-freeform {
+      margin-top: 0.1in;
+
+      p {
+        margin-bottom: 0.05in;
+      }
+    }
+
     p,
     li {
       font-size: var(--cv-print-body);
@@ -214,7 +233,8 @@
       content: none;
     }
 
-    .cv-entry ul {
+    .cv-entry ul,
+    .cv-freeform ul {
       margin-top: 0;
       padding-left: 0.3in;
       list-style: disc;

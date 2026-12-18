@@ -1,5 +1,7 @@
 export type ProjectFilter = "games-art" | "science" | "education"
 
+// A project page. Its CV entry (role, bullets, highlight) lives in content/cv/master.yml,
+// under the same id as this file's name.
 export interface ProjectMetadata {
     name: string
     tags: {
@@ -20,17 +22,6 @@ export interface ProjectMetadata {
     start: string
     /** "YYYY" or "YYYY-MM", or "present" if ongoing. */
     end?: string
-    cv?: {
-        role: string
-        name?: string
-        org: string
-        orgUrl?: string
-        summary?: string
-        bullets?: { text: string, categories?: string[] }[]
-        categories?: string[]
-        priority?: number
-        links?: { label: string, url: string }[]
-    }
     links: {
         url: string
         label: string
