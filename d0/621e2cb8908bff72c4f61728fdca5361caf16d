@@ -1,0 +1,44 @@
+src/app/global.scss
+  s_4426b9ce085711::t_88d0554f966c9b 315,334
+  s_4426b9ce085711::t_bbc7d08d94be4c 335,538
+  s_4426b9ce085711::t_c5c5327cc1fab8 337-338
+  s_4426b9ce085711::t_af49a53672b4ad 313-314,316-333,336,339-368
+  s_4426b9ce085711::t_ebd8311ad9d659 369-371
+src/app/projects/_utils/slugList.js
+  h_19bb0876386cb1 10,14
+src/content/stop-to-play.mdx
+  s_4426b9ce085711::t_cfe6853ccd2cbc 14,32,44,46,48,50,53,57-58,62-64,68
+  h_19bb0876386cb1 10,12,26-31,33-43,45,47,51-52,54,56,59-61
+  s_4426b9ce085711::t_184332917c81ad 55
+  s_4426b9ce085711::t_fd518e4df08a40 65-67
+  s_4426b9ce085711::t_ebd8311ad9d659 49
+src/_components/Carousel.js
+  s_4426b9ce085711::t_c5c5327cc1fab8 8,13,49,57
+  s_4426b9ce085711::t_ebd8311ad9d659 1-2
+  s_4426b9ce085711::t_b5e35c20f4ace7 103
+  s_4426b9ce085711::t_88d0554f966c9b 7
+  s_4426b9ce085711::t_b6c448783ead67 3-6,9-12,14-48,50-56,58-102
+src/mdx-components.tsx
+  s_4426b9ce085711::t_ebd8311ad9d659 4,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d0621e2cb8908bff72c4f61728fdca5361caf16d",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_4426b9ce085711": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c320a545-b357-40f6-b24f-f86d9b1e948b",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
