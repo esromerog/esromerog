@@ -1,0 +1,86 @@
+src/app/cv/_components/FilteredSections.js
+  s_b70ac6af493fe5::t_813258c06ad465 10,15-17,26,29-30,36-37,43
+src/content/eye-am-watching-u.mdx
+  h_19bb0876386cb1 9-10
+  s_5399b4d88e1848::t_e819136ae01c75 11,25-27
+  s_5399b4d88e1848::t_9d3fe293014637 14,23,29,43
+  s_5399b4d88e1848::t_aa4979469cfaed 24,28
+  s_5399b4d88e1848::t_019e9847764a5f 44-47
+src/app/cv/cv.scss
+  s_14deca94b0311f::t_50db41434e746d 48
+src/app/projects/page.js
+  s_b70ac6af493fe5::t_813258c06ad465 5,11-12,15
+src/content/cv/master.yml
+  s_b70ac6af493fe5::t_813258c06ad465 3,13,18,29,33,43,50,60,68,77,88,99,109,121,128,139,146,155,166,177,185,194,204,212,219,227,234,246,255,266,276,286,305,307,309,311,313,315,319,321,323,325,329,331,335,337
+  h_19bb0876386cb1 275
+next.config.ts
+  s_5aadc4a64a7067::t_a7ec4ef9253c93 9-13
+src/content/waterfall.mdx
+  s_b70ac6af493fe5::t_86ce5af05a0d68 5
+src/content/get-it-together.mdx
+  h_19bb0876386cb1 32-33
+src/app/cv/_components/CvEntry.js
+  s_b70ac6af493fe5::t_813258c06ad465 6,11
+src/app/cv/page.js
+  s_b70ac6af493fe5::t_813258c06ad465 29-30
+src/app/cv/[variant]/page.dev.js
+  s_5aadc4a64a7067::t_cdec1d2ace4bbd 1-50
+src/app/projects/_components/ProjectsBrowser.js
+  s_b70ac6af493fe5::t_813258c06ad465 5-6,8-9,12,15,23-33,40
+src/types/projects.ts
+  s_b70ac6af493fe5::t_813258c06ad465 1
+src/app/cv/_utils/getVariant.js
+  s_b70ac6af493fe5::t_813258c06ad465 58
+  s_5aadc4a64a7067::t_59e6b9eb2afb24 14-15
+src/app/cv/_utils/master.js
+  s_b70ac6af493fe5::t_813258c06ad465 10,60-61,63-68
+.gitignore
+  s_5aadc4a64a7067::t_302aba420367a2 18-20
+src/content/cv/profile.json
+  s_b70ac6af493fe5::t_813258c06ad465 6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f99052b8f4c54a3bbf62ad34c9a9e9c957658c0",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_14deca94b0311f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c7587ce1-adb0-470a-ab1e-6bf86363d3d6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_5399b4d88e1848": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67159c23-ff55-4580-bf0a-9c2279895882",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_5aadc4a64a7067": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9484ddf4-e3a1-4450-979e-b9a27a583fab",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_b70ac6af493fe5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a5d9b78b-fb94-4dde-9a5e-b4209e3ec248",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
