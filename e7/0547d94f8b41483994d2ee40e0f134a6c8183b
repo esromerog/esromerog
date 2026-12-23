@@ -1,0 +1,30 @@
+src/app/cv/page.js
+  s_917674de416fbe::t_9f63a1388eec03 6
+src/app/layout.tsx
+  s_917674de416fbe::t_9f63a1388eec03 9
+src/app/global.scss
+  s_917674de416fbe::t_9f63a1388eec03 579-582
+src/app/projects/[slug]/page.js
+  s_917674de416fbe::t_8f489957beef0c 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e70547d94f8b41483994d2ee40e0f134a6c8183b",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_917674de416fbe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5e65e3f7-8e48-4bef-b77c-36719979ac2c",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
