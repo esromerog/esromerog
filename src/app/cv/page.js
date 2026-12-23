@@ -3,7 +3,7 @@ import CvShell from "./_components/CvShell";
 import FilteredSections from "./_components/FilteredSections";
 import { getCv } from "./_utils/getCv";
 
-export const metadata = { title: "CV · Esteban Romero" };
+export const metadata = { title: "CV · esteban romero" };
 
 // The master CV shows each entry's `bullets`. `more` is only for tailored CVs, so it stays out of this page.
 const withoutMore = (entries) => entries.map(({ more, ...e }) => e);

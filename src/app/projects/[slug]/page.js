@@ -4,7 +4,7 @@ import LinkButton from "../../../_components/LinkButton";
 import { Publications } from "../../../_components/Publication";
 import { slugList } from "../_utils/slugList";
 
-const SITE_NAME = "Esteban Romero";
+const SITE_NAME = "esteban romero";
 
 // Title, description and card image for link previews (Slack, iMessage, Discord, X, ...).
 // Relative image paths resolve against metadataBase, set in the root layout.

@@ -576,7 +576,10 @@ img {
 }
 
 .navbar.active {
-  height: calc(100vh);
+  // 100vh is the *small* viewport on mobile browsers, which leaves a gap under
+  // the menu when the toolbar is collapsed/floating. lvh always reaches the bottom.
+  height: 100vh;
+  height: 100lvh;
   transition: height 0.5s;
   flex-direction: column;
   justify-content: center;

@@ -6,7 +6,7 @@ import profile from '@/content/cv/profile.json';
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.links.website),
-  title: 'Esteban Romero',
+  title: 'esteban romero',
   description: 'Hi! Welcome to my portfolio website :)',
 }
 
