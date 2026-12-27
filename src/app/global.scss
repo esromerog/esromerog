@@ -281,7 +281,11 @@ canvas {
     justify-content: center;
     align-items: flex-start;
     width: 100%;
+    // Mobile Safari's 100vh is the *large* viewport (toolbars retracted), so the
+    // bottom of this scroller sits behind the toolbar and the last lines can't be
+    // reached. dvh tracks the visible area; vh is the fallback for older browsers.
     height: 100vh;
+    height: 100dvh;
     overflow-y: scroll;
   }
   .projects-text {
@@ -576,10 +580,11 @@ img {
 }
 
 .navbar.active {
-  // 100vh is the *small* viewport on mobile browsers, which leaves a gap under
-  // the menu when the toolbar is collapsed/floating. lvh always reaches the bottom.
+  // On mobile browsers 100vh (= 100lvh) is the viewport with the toolbars
+  // retracted, so the menu would extend under the bottom bar and its centered
+  // links would sit too low. dvh is the visible area; vh is the fallback.
   height: 100vh;
-  height: 100lvh;
+  height: 100dvh;
   transition: height 0.5s;
   flex-direction: column;
   justify-content: center;
