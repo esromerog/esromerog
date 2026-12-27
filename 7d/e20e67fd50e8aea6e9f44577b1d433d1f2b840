@@ -1,0 +1,25 @@
+src/app/global.scss
+  s_7cbbe4276a5f9a::t_2dee1c849b4211 284-286,288
+  s_7cbbe4276a5f9a::t_4ecce321ff391f 583-585,587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7de20e67fd50e8aea6e9f44577b1d433d1f2b840",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_7cbbe4276a5f9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "747e505c-3def-4f7c-8f8a-e1a01933ebb4",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
