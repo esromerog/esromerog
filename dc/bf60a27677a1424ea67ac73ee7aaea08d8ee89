@@ -1,0 +1,35 @@
+src/app/projects/page.js
+  s_7cbbe4276a5f9a::t_49495f9d72d1ad 20
+src/_components/Navbar.js
+  s_7cbbe4276a5f9a::t_49495f9d72d1ad 16-17
+  s_7cbbe4276a5f9a::t_e9e322a1ea3300 13,20,22,26
+  s_7cbbe4276a5f9a::t_7b19feae1cc08f 3,12,21,23-25,27-31,33-36,83-84
+src/app/global.scss
+  s_7cbbe4276a5f9a::t_49495f9d72d1ad 11-12,155-170,300-301,497-499,502-504,510,558,606
+src/app/cv/cv.scss
+  s_7cbbe4276a5f9a::t_e9e322a1ea3300 137
+  s_7cbbe4276a5f9a::t_49495f9d72d1ad 150
+src/app/intro/_components/intro.js
+  s_7cbbe4276a5f9a::t_49495f9d72d1ad 29-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dcbf60a27677a1424ea67ac73ee7aaea08d8ee89",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_7cbbe4276a5f9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "747e505c-3def-4f7c-8f8a-e1a01933ebb4",
+        "model": "unknown"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
