@@ -17,7 +17,7 @@ export default async function ProjectsPage(props) {
 
   return (
     <div className="projects-page">
-      <div className="position-absolute">
+      <div className="shader-background">
         <ShaderBackground key={props.params} />
       </div>
       <div className="scrollable-projects">

@@ -134,7 +134,7 @@
 @media print {
   body {
     overflow: visible;
-    background: #fff;
+    background: #fff !important; // the navbar sets an inline body color
   }
 
   .navbar-container,
@@ -147,8 +147,7 @@
 
     .scrollable-projects {
       display: block;
-      height: auto;
-      overflow: visible;
+      min-height: 0;
     }
 
     .projects-text {

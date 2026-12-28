@@ -26,7 +26,9 @@ function StartScreen() {
         document.body.style.backgroundColor = "black";
 
        // ScrambleLetters(header.current);
-        
+
+        // The other pages scroll the document, so don't leave it locked
+        return () => { document.body.style.overflowY = ""; };
     }, [])
 
 
